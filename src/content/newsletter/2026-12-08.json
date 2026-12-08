@@ -1,0 +1,684 @@
+{
+  "model": "claude-haiku-5-5",
+  "digestDate": "Dienstag, 8. Dezember 2026",
+  "summary": "Die US-Notenbank Fed dürfte am Mittwoch den Leitzins erneut anheben, während in Sachsen-Anhalt erstmals ein AfD-Politiker Ministerpräsident wird. Dazu kommen ein Urteil zur Verrechnung von Aktienverlusten, Stellenabbau bei Audi und eine verschobene Rentenreform, die Depot und Altersvorsorge direkt betreffen.",
+  "topThree": [
+    {
+      "title": "Fed dürfte Leitzins erneut erhöhen – Entscheidung am Mittwoch",
+      "briefing": "Die US-Notenbank Fed entscheidet am Mittwoch über den Leitzins (Zinssatz, zu dem sich Banken untereinander über Nacht Geld leihen). Laut Fox Business erwarten Märkte eine Erhöhung um 0,25 Prozentpunkte auf 4 bis 4,25 Prozent, weil die Inflation laut AP hartnäckig hoch bleibt. Trump fordert dagegen eine „riesige“ Zinssenkung, die Notenbank dürfte ihn laut NZZ aber ignorieren.",
+      "impact": "Wer US-Aktien-ETFs hält, spürt die Entscheidung direkt, weil Anleger schon vor der Verkündung nervös reagieren. Höhere US-Leitzinsen verteuern tendenziell auch Kredite in den USA und können den Dollar-Kurs beeinflussen.",
+      "tag": "Geldpolitik",
+      "sources": [
+        {
+          "source": "Fox Business",
+          "link": "https://www.foxbusiness.com/economy/fed-poised-raise-rates-again-what-comes-next-could-key",
+          "ausrichtung": "rechts"
+        },
+        {
+          "source": "NZZ",
+          "link": "https://www.nzz.ch/wirtschaft/donald-trump-will-eine-riesige-zinssenkung-aber-das-fed-wird-ihn-ignorieren-und-den-leitzins-wohl-abermals-erhoehen-ld.10082601",
+          "ausrichtung": "Mitte-rechts"
+        },
+        {
+          "source": "AP",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXR2YUp5QlBSUElXcVZGb3hTM3lHUlFuSXdfUFhOMlg5LTNpVkFQTEhCMHJ2MFBvYTM0Q2VLUmxfNVlMY2hUQ0hFclpiSXNHejFqTU04YmU5cXBEMXFDY2tHV0RqX3hXc0NHQ19rMThUUXFmUUZiUmlGMVZfN2xGaUdId0ZXZ3JZeEVhYmhyR05UZ0xfMGc?oc=5",
+          "ausrichtung": "Mitte"
+        },
+        {
+          "source": "Tagesschau",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
+          "ausrichtung": "Mitte"
+        },
+        {
+          "source": "Manager Magazin",
+          "link": "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-startet-mit-gewinnen-anleger-vor-fed-zinsentscheid-vorsichtig-a-7aa1be97-8ad9-49f7-b005-3a6c33af3b2b#ref=rss",
+          "ausrichtung": "Mitte"
+        }
+      ]
+    },
+    {
+      "title": "Verluste aus Aktienverkäufen müssen neu geregelt werden",
+      "briefing": "Das Bundesverfassungsgericht hält die Beschränkung der Verlustverrechnung bei Aktien für verfassungswidrig. Bisher lassen sich Aktienverluste nur mit Gewinnen aus Aktienverkäufen verrechnen, nicht mit Fonds- oder Zertifikategewinnen. Der Gesetzgeber hat laut Manager Magazin bis Ende 2027 Zeit für eine Neuregelung.",
+      "impact": "Anleger mit Aktienverlusten dürften künftig breiter verrechnen können, etwa mit Fondsgewinnen. Ab wann genau, hängt von der Neuregelung ab, die Handelsblatt als offen beschreibt.",
+      "tag": "Politik",
+      "sources": [
+        {
+          "source": "Handelsblatt",
+          "link": "https://www.handelsblatt.com/finanzen/steuern-recht/bvg-verlangt-nachbesserung-verluste-aus-aktienverkaeufen-bald-breiter-verrechenbar/100276121.html",
+          "ausrichtung": "Mitte-rechts"
+        },
+        {
+          "source": "Manager Magazin",
+          "link": "https://www.manager-magazin.de/politik/deutschland/kapitalertragsteuer-bund-muss-verrechnung-von-aktienverlusten-neu-ordnen-a-887f8dee-ddbc-4606-97b6-eba20c12a72b#ref=rss",
+          "ausrichtung": "Mitte"
+        },
+        {
+          "source": "taz",
+          "link": "https://taz.de/Gericht-kippt-Steuerregel/!6237116/",
+          "ausrichtung": "links"
+        },
+        {
+          "source": "Süddeutsche",
+          "link": "https://www.sueddeutsche.de/wirtschaft/aktien-verkaufen-steuern-verluste-fonds-entscheidung-anleger-li.3592905",
+          "ausrichtung": "Mitte-links"
+        },
+        {
+          "source": "Tagesschau",
+          "link": "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html",
+          "ausrichtung": "Mitte"
+        }
+      ]
+    },
+    {
+      "title": "Audi will in Deutschland bis zu 12.500 Stellen streichen",
+      "briefing": "Audi investiert in den USA und hat den Bau eines Werks im Bundesstaat Georgia gebilligt. Laut IG Metall sind in Deutschland bis zu 12.500 Stellen bedroht, und die verbleibenden Beschäftigten sollen laut Spiegel bis zu 20 Prozent weniger arbeiten und verdienen. Für das Werk Neckarsulm gibt es laut Spiegel eine Perspektive, allerdings unter einer Bedingung.",
+      "impact": "Beschäftigte an deutschen Audi-Standorten müssen mit Stellenabbau sowie weniger Arbeitszeit und Lohn rechnen, sofern die Pläne so umgesetzt werden. Der Umbau zeigt, wie stark die Autoindustrie beim Personal spart.",
+      "tag": "Konjunktur",
+      "sources": [
+        {
+          "source": "Spiegel",
+          "link": "https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen-a-d502e9cb-39ef-4263-bbf6-d912dc1cb974#ref=rss",
+          "ausrichtung": "Mitte-links"
+        },
+        {
+          "source": "Welt",
+          "link": "https://www.welt.de/wirtschaft/article6b16c3e585c5a949b450c65c/audi-laut-ig-metall-sind-bis-zu-12-500-stellen-in-deutschland-bedroht.html",
+          "ausrichtung": "Mitte-rechts"
+        },
+        {
+          "source": "Süddeutsche",
+          "link": "https://www.sueddeutsche.de/wirtschaft/audi-usa-stellenabbau-neckarsulm-georgia-li.3591978",
+          "ausrichtung": "Mitte-links"
+        },
+        {
+          "source": "Spiegel",
+          "link": "https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss",
+          "ausrichtung": "Mitte-links"
+        }
+      ]
+    }
+  ],
+  "clusters": [
+    {
+      "name": "Industrie und Arbeitsmarkt",
+      "emoji": "🏭",
+      "items": [
+        {
+          "title": "Schaeffler will Gehälter kürzen und Arbeitszeit reduzieren",
+          "oneLine": "Der Zulieferer will über den neuen Tarifvertrag Löhne und Arbeitszeit senken, nachdem Tausende Stellen wegfallen.",
+          "sources": [
+            {
+              "source": "Manager Magazin",
+              "link": "https://www.manager-magazin.de/unternehmen/mobilitaet/schaeffler-will-gehaelter-kuerzen-und-arbeitszeit-reduzieren-a-71b4afae-1c62-4e20-b050-7ac32262fcd5#ref=rss",
+              "ausrichtung": "Mitte"
+            },
+            {
+              "source": "Spiegel",
+              "link": "https://www.spiegel.de/wirtschaft/unternehmen/auto-zulieferer-schaeffler-will-arbeitszeit-bei-weniger-gehalt-reduzieren-a-97ece023-e0e2-470e-81f0-ec570a8d257e#ref=rss",
+              "ausrichtung": "Mitte-links"
+            },
+            {
+              "source": "Süddeutsche",
+              "link": "https://www.sueddeutsche.de/wirtschaft/schaeffler-klaus-rosenfeld-stellenabbau-autoindustrie-interview-li.3589320",
+              "ausrichtung": "Mitte-links"
+            }
+          ]
+        },
+        {
+          "title": "Mercedes kippt die 35-Stunden-Woche",
+          "oneLine": "Das Sparpaket ohne Werksschließungen sieht zwei Stunden Mehrarbeit pro Woche ohne Lohnausgleich vor.",
+          "sources": [
+            {
+              "source": "taz",
+              "link": "https://taz.de/Einigung-auf-Sparpaket-bei-Mercedes-Benz/!6236506/",
+              "ausrichtung": "links"
+            }
+          ]
+        },
+        {
+          "title": "Insolvenzen erreichen höchsten Stand seit 2012",
+          "oneLine": "Mehr als 26.000 Firmenpleiten bedrohen laut Welt über 300.000 Arbeitsplätze, betroffen sind fast alle Branchen.",
+          "sources": [
+            {
+              "source": "Spiegel",
+              "link": "https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012-a-39d2e8e3-a5ba-4794-95cb-e031659b7f3e#ref=rss",
+              "ausrichtung": "Mitte-links"
+            },
+            {
+              "source": "Tagesschau",
+              "link": "https://www.tagesschau.de/wirtschaft/unternehmen/insolvenzen-pleiten-krise-100.html",
+              "ausrichtung": "Mitte"
+            },
+            {
+              "source": "Welt",
+              "link": "https://www.welt.de/wirtschaft/plus6b12a096d08af517bfabd64a/deutschlands-insolvenzwelle-erreicht-ein-neues-ausmass-und-ein-ende-ist-nicht-in-sicht.html",
+              "ausrichtung": "Mitte-rechts"
+            },
+            {
+              "source": "Süddeutsche",
+              "link": "https://www.sueddeutsche.de/wirtschaft/pleiten-firmen-unternehmen-deutschland-li.3592806",
+              "ausrichtung": "Mitte-links"
+            }
+          ]
+        },
+        {
+          "title": "Chemieindustrie produziert im vierten schwachen Jahr weniger",
+          "oneLine": "Die Anlagen sind zu weniger als drei Vierteln ausgelastet, und in der Branche fallen Stellen weg.",
+          "sources": [
+            {
+              "source": "Tagesschau",
+              "link": "https://www.tagesschau.de/wirtschaft/chemieindustrie-bilanz-2026-100.html",
+              "ausrichtung": "Mitte"
+            }
+          ]
+        },
+        {
+          "title": "Maschinenbauer investieren verstärkt außerhalb Europas",
+          "oneLine": "Nur 20 Prozent investieren laut Welt noch in zusätzliche Kapazitäten in Deutschland, fast zwei Drittel setzen auf Ausland.",
+          "sources": [
+            {
+              "source": "Welt",
+              "link": "https://www.welt.de/wirtschaft/plus6b164f0433e2a8e9010e032e/sehr-lautes-warnsignal-die-stille-abwanderung-der-deutschen-maschinenbauer.html",
+              "ausrichtung": "Mitte-rechts"
+            }
+          ]
+        },
+        {
+          "title": "Industrieaufträge im Oktober überraschend gesunken",
+          "oneLine": "Die Auftragseingänge der Industrie fielen entgegen den Erwartungen, was auf schwächere Produktion hindeutet.",
+          "sources": [
+            {
+              "source": "Welt",
+              "link": "https://www.welt.de/wirtschaft/video6b169ec404572873b6dd5ae9/boerse-am-mittag-industrieauftraege-fuer-oktober-ueberraschend-gesunken.html",
+              "ausrichtung": "Mitte-rechts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Konzerne und Börse",
+      "emoji": "📈",
+      "items": [
+        {
+          "title": "Thyssenkrupp steigert Ergebnis, Ausblick enttäuscht Anleger",
+          "oneLine": "Der Konzern hat sein bereinigtes Ergebnis gesteigert, doch der vorsichtige Ausblick lässt die Aktie fallen.",
+          "sources": [
+            {
+              "source": "Handelsblatt",
+              "link": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-thyssenkrupp-legt-operativ-zu-dividende-soll-gleich-bleiben/24098412.html",
+              "ausrichtung": "Mitte-rechts"
+            },
+            {
+              "source": "Manager Magazin",
+              "link": "https://www.manager-magazin.de/unternehmen/industrie/thyssenkrupp-aktie-faellt-vorsichtiger-ausblick-verunsichert-anleger-a-eab02c96-f475-4d5b-a29e-747fec02238b#ref=rss",
+              "ausrichtung": "Mitte"
+            },
+            {
+              "source": "Tagesschau",
+              "link": "https://www.tagesschau.de/wirtschaft/unternehmen/thyssenkrupp-jahreszahlen-ausblick-100.html",
+              "ausrichtung": "Mitte"
+            }
+          ]
+        },
+        {
+          "title": "Thyssenkrupp will Mehrheit an Stahlsparte abgeben",
+          "oneLine": "Der Konzern plant die Abspaltung seines Stahlgeschäfts und will die Mehrheit daran verlieren.",
+          "sources": [
+            {
+              "source": "Welt",
+              "link": "https://www.welt.de/wirtschaft/plus6b17f4e765acc5264b6b9076/konzernumbau-thyssenkrupp-bereitet-den-radikalsten-schritt-seiner-geschichte-vor.html",
+              "ausrichtung": "Mitte-rechts"
+            },
+            {
+              "source": "FAZ",
+              "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/thyssenkrupp-plant-spin-off-der-stahlsparte-aktie-bricht-ein-201755508.html",
+              "ausrichtung": "Mitte-rechts"
+            }
+          ]
+        },
+        {
+          "title": "Tesla und SpaceX beenden Fusionsgespräche",
+          "oneLine": "Die Unternehmen konnten sich nicht auf Bewertung und Konditionen einigen, beide werden von Elon Musk geführt.",
+          "sources": [
+            {
+              "source": "Spiegel",
+              "link": "https://www.spiegel.de/wirtschaft/tesla-und-spacex-beenden-fusionsgespraeche-a-48dfc1b2-c250-4e26-88d4-e9f7bbd59b4e#ref=rss",
+              "ausrichtung": "Mitte-links"
+            },
+            {
+              "source": "NPR",
+              "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+              "ausrichtung": "Mitte-links"
+            },
+            {
+              "source": "Süddeutsche",
+              "link": "https://www.sueddeutsche.de/wirtschaft/elon-musk-space-x-tesla-firmenfusion-boerse-li.3592388",
+              "ausrichtung": "Mitte-links"
+            }
+          ]
+        },
+        {
+          "title": "US-Börsen handeln ab sofort fast rund um die Uhr",
+          "oneLine": "Anleger können US-Aktien nun von Sonntagabend bis Freitagabend nahezu 23 Stunden am Tag handeln.",
+          "sources": [
+            {
+              "source": "NPR",
+              "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+              "ausrichtung": "Mitte-links"
+            },
+            {
+              "source": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+              "ausrichtung": "Mitte"
+            },
+            {
+              "source": "NZZ",
+              "link": "https://www.nzz.ch/wirtschaft/nvidia-verliert-im-ersten-nachthandel-aber-asiens-boersen-reagieren-erleichtert-ld.10085149",
+              "ausrichtung": "Mitte-rechts"
+            }
+          ]
+        },
+        {
+          "title": "Renk richtet sich stärker auf Rüstungsgeschäft aus",
+          "oneLine": "Der Getriebehersteller verkauft einen Teil seines zivilen Geschäfts und baut Antriebe für Panzer und Schiffe aus.",
+          "sources": [
+            {
+              "source": "FAZ",
+              "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/renk-chef-alexander-sagel-baut-das-ruestungsgeschaeft-aus-201754719.html",
+              "ausrichtung": "Mitte-rechts"
+            }
+          ]
+        },
+        {
+          "title": "TKMS wird Hamburger Unternehmen",
+          "oneLine": "Der Marinewerft-Konzern meldet ein volles Auftragsbuch und verlegt den Sitz 2027 nach Hamburg.",
+          "sources": [
+            {
+              "source": "Welt",
+              "link": "https://www.welt.de/regionales/hamburg/article6b167bf978b8fe1a6fcb2413/marineruestung-tkms-wird-ein-hamburger-unternehmen.html",
+              "ausrichtung": "Mitte-rechts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tech und KI",
+      "emoji": "🤖",
+      "items": [
+        {
+          "title": "Nvidia-Chefjurist widerspricht Konzernchef Huang",
+          "oneLine": "Im US-Kongress erinnert sich Teter in zentralen Punkten anders als Huang, etwa beim Lieferstopp an Megaspeed.",
+          "sources": [
+            {
+              "source": "Spiegel",
+              "link": "https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-justiziar-widerspricht-konzernchef-vor-us-kongress-a-1100c256-90ee-4bab-85e7-476a1981487a#ref=rss",
+              "ausrichtung": "Mitte-links"
+            },
+            {
+              "source": "FAZ",
+              "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/nvidia-chefjurist-tim-teter-widerspricht-jensen-huang-in-wichtigen-punkten-accg-201754276.html",
+              "ausrichtung": "Mitte-rechts"
+            },
+            {
+              "source": "Tagesschau",
+              "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjursit-widerspricht-huang-100.html",
+              "ausrichtung": "Mitte"
+            },
+            {
+              "source": "Süddeutsche",
+              "link": "https://www.sueddeutsche.de/wirtschaft/nvidia-jensen-huang-chefjurist-tim-teter-kongress-li.3592791",
+              "ausrichtung": "Mitte-links"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia musste nicht öffentliche Bedingungen für China akzeptieren",
+          "oneLine": "Laut Anhörung ging Nvidia für eine Schlüsseltechnologie Verpflichtungen ein, die nicht öffentlich sind.",
+          "sources": [
+            {
+              "source": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+              "ausrichtung": "Mitte"
+            },
+            {
+              "source": "AP",
+              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOUhCU2hGa1gxM3N1OE9QNG9yYjNZc19MdC16dUI3OUpaN1QtTXFRRWQwZ0lmQkRhTm9uU0xSdXlhVzVONlJ3Z00ya092UEctaXRoSng1Uk0wYnNOcHZmdjBiRWtfWDljb1hPX0h5Mk03a250eWtmRWV1YWVsejZxQk5DWmp3YnppMGFUYVMxZV9qQQ?oc=5",
+              "ausrichtung": "Mitte"
+            },
+            {
+              "source": "heise",
+              "link": "https://www.heise.de/news/Nvidia-koennte-die-Mellanox-Uebernahme-auf-die-Fuesse-fallen-11553437.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+              "ausrichtung": "Mitte"
+            }
+          ]
+        },
+        {
+          "title": "Megaspeed-Manager angeklagt: Nvidia-Chips nach China umgeleitet",
+          "oneLine": "Laut US-Anklage half ein Megaspeed-Verantwortlicher beim Umleiten von KI-Chips, heise sieht die Schmuggelrouten nach Europa wandern.",
+          "sources": [
+            {
+              "source": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+              "ausrichtung": "Mitte"
+            },
+            {
+              "source": "AP",
+              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
+              "ausrichtung": "Mitte"
+            },
+            {
+              "source": "heise",
+              "link": "https://www.heise.de/news/Schmuggel-von-KI-Chips-nach-China-angeblich-verstaerkt-ueber-Europa-11553161.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+              "ausrichtung": "Mitte"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia: Investor klagt, Finanzbericht verzögert sich",
+          "oneLine": "Nvidia meldet Schwächen bei internen Kontrollen wegen der Huang-Affäre, zudem klagt ein Investor gegen den Verwaltungsrat.",
+          "sources": [
+            {
+              "source": "Manager Magazin",
+              "link": "https://www.manager-magazin.de/unternehmen/tech/nvidia-affaere-chefjurist-stellt-zentrale-aussagen-von-jensen-huang-infrage-a-b10f2b75-994a-4e4d-843f-ea76de762965#ref=rss",
+              "ausrichtung": "Mitte"
+            },
+            {
+              "source": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+              "ausrichtung": "Mitte"
+            }
+          ]
+        },
+        {
+          "title": "EU stuft Cloud-Dienste von Amazon und Microsoft als Gatekeeper ein",
+          "oneLine": "AWS und Azure fallen erstmals unter den Digital Markets Act und sollen Kunden den Anbieterwechsel erleichtern.",
+          "sources": [
+            {
+              "source": "heise",
+              "link": "https://www.heise.de/news/EU-Kommission-Amazons-und-Microsofts-Clouddienste-sind-Gatekeeper-11553585.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+              "ausrichtung": "Mitte"
+            },
+            {
+              "source": "Süddeutsche",
+              "link": "https://www.sueddeutsche.de/wirtschaft/eu-kommission-cloud-dienste-amazon-microsoft-wettbewerbsaufsicht-li.3592726",
+              "ausrichtung": "Mitte-links"
+            }
+          ]
+        },
+        {
+          "title": "Microsoft fordert von Washington schnellere KI-Regeln",
+          "oneLine": "Präsident Brad Smith will keine Sicherheitsentscheidungen den großen KI-Entwicklern überlassen und mahnt zum Handeln.",
+          "sources": [
+            {
+              "source": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+              "ausrichtung": "Mitte"
+            },
+            {
+              "source": "MarketWatch",
+              "link": "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829?mod=mw_rss_topstories",
+              "ausrichtung": "Mitte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Energie und Rohstoffe",
+      "emoji": "⚡",
+      "items": [
+        {
+          "title": "Frankreich will acht neue Atomreaktoren bauen",
+          "oneLine": "Präsident Macron will die Atomkraft ausbauen, die in Frankreich bereits 68 Prozent des Stroms liefert.",
+          "sources": [
+            {
+              "source": "Spiegel",
+              "link": "https://www.spiegel.de/wirtschaft/frankreich-emmanuel-macron-kuendigt-acht-neue-atomreaktoren-an-a-5181b634-6cf5-4e2b-96b5-98b68469cc45#ref=rss",
+              "ausrichtung": "Mitte-links"
+            },
+            {
+              "source": "taz",
+              "link": "https://taz.de/Kernkraft-in-Frankreich/!6237112/",
+              "ausrichtung": "links"
+            },
+            {
+              "source": "Süddeutsche",
+              "link": "https://www.sueddeutsche.de/wirtschaft/frankreich-atomkraft-emmanuel-macron-marine-le-pen-atomreaktoren-li.3592672",
+              "ausrichtung": "Mitte-links"
+            }
+          ]
+        },
+        {
+          "title": "SPD und Union finden neuen Kompromiss zum EEG",
+          "oneLine": "Die Einigung für das Energiepaket gilt nur, wenn die Unionsfraktion geschlossen zustimmt, und die Zeit bis Jahresende ist knapp.",
+          "sources": [
+            {
+              "source": "Süddeutsche",
+              "link": "https://www.sueddeutsche.de/wirtschaft/eeg-energiepaket-erneuerbare-energien-solaranlagen-2027-li.3592816",
+              "ausrichtung": "Mitte-links"
+            },
+            {
+              "source": "Spiegel",
+              "link": "https://www.spiegel.de/wirtschaft/soziales/eeg-und-netzpaket-neuer-kompromiss-fuer-energiepaket-a-cae5d432-2e3d-470a-b0c2-bd4dc5cad3df#ref=rss",
+              "ausrichtung": "Mitte-links"
+            },
+            {
+              "source": "Welt",
+              "link": "https://www.welt.de/wirtschaft/article6b16f5baafc00a40414b93c4/erneuerbare-energien-reiche-will-guenstigere-oekostromfoerderung-spd-wirft-ministerin-unserioese-kostenberechnung-vor.html",
+              "ausrichtung": "Mitte-rechts"
+            }
+          ]
+        },
+        {
+          "title": "Freie Tankstellen protestieren gegen Spritpreisdeckel",
+          "oneLine": "Die geplante Preisobergrenze für Benzin und Diesel trifft laut Spiegel kleine Tankstellen ohne Raffinerie besonders hart.",
+          "sources": [
+            {
+              "source": "Spiegel",
+              "link": "https://www.spiegel.de/wirtschaft/unternehmen/spritpreisdeckel-freie-tankstellen-rufen-zum-protest-gegen-regelung-auf-a-7dacd6d6-2a3b-4120-87ff-561c767b7bd7#ref=rss",
+              "ausrichtung": "Mitte-links"
+            }
+          ]
+        },
+        {
+          "title": "Bundesnetzagentur: Preiserhöhungen nicht vorschnell kündigen",
+          "oneLine": "Einige Strom- und Gasanbieter kündigen Erhöhungen an, die laut Behörde nicht sofort wirksam werden.",
+          "sources": [
+            {
+              "source": "Handelsblatt",
+              "link": "https://www.handelsblatt.com/finanzen/steuern-recht/tipp-der-bundesnetzagentur-energiepreiserhoehung-angekuendigt-nicht-vorschnell-kuendigen/100276124.html",
+              "ausrichtung": "Mitte-rechts"
+            }
+          ]
+        },
+        {
+          "title": "Stromsperren nehmen zu: 18.000 Haushalte über 90 Tage ohne Strom",
+          "oneLine": "Energieversorger ordnen häufiger Strom- und Gassperren an, 2025 waren knapp 18.000 Haushalte über 90 Tage ohne Strom.",
+          "sources": [
+            {
+              "source": "taz",
+              "link": "https://taz.de/Energiearmut-in-Deutschland/!6236663/",
+              "ausrichtung": "links"
+            }
+          ]
+        },
+        {
+          "title": "Rohstoffhändler verdienen außergewöhnlich an der Ölkrise",
+          "oneLine": "Trafigura und Glencore profitierten laut NZZ von schwierigen und teuren Öltransporten während des Iran-Kriegs.",
+          "sources": [
+            {
+              "source": "NZZ",
+              "link": "https://www.nzz.ch/wirtschaft/profiteure-der-oelkrise-die-schweizer-rohstoffhaendler-trafigura-und-glencore-machen-aussergewoehnliche-gewinne-ld.10086179",
+              "ausrichtung": "Mitte-rechts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Geld und Vorsorge",
+      "emoji": "💶",
+      "items": [
+        {
+          "title": "Altersvorsorgedepot: Steuervorteil nicht immer größer",
+          "oneLine": "Exklusive Berechnungen des Handelsblatts zeigen, dass das geförderte Depot nicht immer günstiger ist als ein normales Depot.",
+          "sources": [
+            {
+              "source": "Handelsblatt",
+              "link": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/rente-warum-sich-der-steuervorteil-beim-altersvorsorgedepot-nicht-immer-lohnt/100268247.html",
+              "ausrichtung": "Mitte-rechts"
+            }
+          ]
+        },
+        {
+          "title": "Rentenreform verschiebt sich auf 2027",
+          "oneLine": "Das Kabinett beschließt das Rentenpaket erst 2027, die Kapitalrente soll laut Koalition ab 2028 kommen.",
+          "sources": [
+            {
+              "source": "FAZ",
+              "link": "https://www.faz.net/aktuell/wirtschaft/rentenreform-verschiebt-sich-auf-2027-cdu-und-spd-streiten-um-rente-mit-63-und-kapitalrente-201755968.html",
+              "ausrichtung": "Mitte-rechts"
+            },
+            {
+              "source": "Tagesschau",
+              "link": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
+              "ausrichtung": "Mitte"
+            },
+            {
+              "source": "Manager Magazin",
+              "link": "https://www.manager-magazin.de/politik/deutschland/rente-entscheidung-ueber-rentenpaket-im-kabinett-vertagt-a-57f0043f-e394-49bb-8d60-5df583c998f1#ref=rss",
+              "ausrichtung": "Mitte"
+            }
+          ]
+        },
+        {
+          "title": "Einkommensteuerreform verzögert sich: weniger Netto im Januar",
+          "oneLine": "Weil Union und SPD sich nicht einigen, bekommen Millionen Beschäftigte zum Jahresbeginn weniger Netto als versprochen.",
+          "sources": [
+            {
+              "source": "Welt",
+              "link": "https://www.welt.de/wirtschaft/plus6b16afa95f60270cb3821804/ausbleibende-steuerreform-weniger-netto-im-januar-jetzt-trifft-der-koalitionsstreit-millionen-arbeitnehmer.html",
+              "ausrichtung": "Mitte-rechts"
+            }
+          ]
+        },
+        {
+          "title": "Babyboomer verkaufen Immobilien: Was das für die Preise heißt",
+          "oneLine": "Eine vorab vorliegende Handelsblatt-Studie zeigt die Folgen für alle 400 deutschen Landkreise und Städte.",
+          "sources": [
+            {
+              "source": "Handelsblatt",
+              "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-wie-die-haeuser-der-babyboomer-bald-den-immobilienmarkt-veraendern/100260073.html",
+              "ausrichtung": "Mitte-rechts"
+            }
+          ]
+        },
+        {
+          "title": "Neue EU-Regel: Banken kürzen Dispo-Spielräume",
+          "oneLine": "Eine Welt-Auswertung zeigt, dass die Vorschrift zum Verbraucherschutz Banken veranlasst, Kunden den Puffer zu streichen.",
+          "sources": [
+            {
+              "source": "Welt",
+              "link": "https://www.welt.de/wirtschaft/plus6b12cbca66480c799eaa4e5f/exklusive-auswertung-die-neue-dispo-falle-warum-banken-ihren-kunden-ploetzlich-den-letzten-puffer-streichen.html",
+              "ausrichtung": "Mitte-rechts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Politik und Welt",
+      "emoji": "🌍",
+      "items": [
+        {
+          "title": "AfD-Politiker Siegmund wird Ministerpräsident in Sachsen-Anhalt",
+          "oneLine": "Im zweiten Wahlgang erhält Siegmund 44 Stimmen, Kanzler Merz spricht von einer „tiefen Zäsur“ für das Land.",
+          "sources": [
+            {
+              "source": "Tagesschau",
+              "link": "https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html",
+              "ausrichtung": "Mitte"
+            },
+            {
+              "source": "Tagesschau",
+              "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-erster-wahlgang-100.html",
+              "ausrichtung": "Mitte"
+            },
+            {
+              "source": "Tagesschau",
+              "link": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
+              "ausrichtung": "Mitte"
+            }
+          ]
+        },
+        {
+          "title": "Wirtschaftsverbände warnen vor Jobverlusten in Sachsen-Anhalt",
+          "oneLine": "Sie befürchten laut Manager Magazin weniger ausländische Fachkräfte, weniger Investitionen und schlechtere Planungssicherheit.",
+          "sources": [
+            {
+              "source": "Manager Magazin",
+              "link": "https://www.manager-magazin.de/politik/deutschland/sachsen-anhalt-wirtschaftsverbaende-warnen-nach-afd-wahl-vor-jobverlusten-a-ae0b9380-0eec-4e96-a425-fbdee713dcb1#ref=rss",
+              "ausrichtung": "Mitte"
+            },
+            {
+              "source": "Handelsblatt",
+              "link": "https://www.handelsblatt.com/unternehmen/industrie/sachsen-anhalt-so-reagiert-die-wirtschaft-auf-siegmunds-wahl/100276052.html",
+              "ausrichtung": "Mitte-rechts"
+            },
+            {
+              "source": "Handelsblatt",
+              "link": "https://www.handelsblatt.com/audio/today/today-iwh-praesident-ein-schockierender-tag-ein-historischer-tag/100276128.html",
+              "ausrichtung": "Mitte-rechts"
+            }
+          ]
+        },
+        {
+          "title": "Frankreich: Misstrauensvotum wegen Haushaltsstreit droht",
+          "oneLine": "Premier Lecornu bringt einen Teil des Haushalts ohne Abstimmung durch, Sozialisten und Linke kündigen ein Misstrauensvotum an.",
+          "sources": [
+            {
+              "source": "Handelsblatt",
+              "link": "https://www.handelsblatt.com/politik/international/haushaltsstreit-frankreichs-regierung-droht-misstrauensvotum/100276131.html",
+              "ausrichtung": "Mitte-rechts"
+            }
+          ]
+        },
+        {
+          "title": "USA nehmen iranisches Schattenölnetz ins Visier",
+          "oneLine": "Die US-Operation „Economic Outcast“ trifft ein großes Ölnetzwerk, Finanzminister Bessent sagt, Iran habe kaum noch Optionen.",
+          "sources": [
+            {
+              "source": "Fox Business",
+              "link": "https://www.foxbusiness.com/economy/bessent-tightens-noose-around-iran-targeting-shadow-oil-network",
+              "ausrichtung": "rechts"
+            }
+          ]
+        },
+        {
+          "title": "Niederlande werben in USA gegen Exportbeschränkungen für ASML",
+          "oneLine": "Ein geplantes US-Gesetz träfe ASML laut FAZ hart, auch deutsche Zulieferer wären betroffen.",
+          "sources": [
+            {
+              "source": "FAZ",
+              "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/handelsstreit-den-haag-kaempft-in-amerika-fuer-chipmaschinenhersteller-asml-201754883.html",
+              "ausrichtung": "Mitte-rechts"
+            }
+          ]
+        },
+        {
+          "title": "Trump droht mit Kürzung der US-Hilfen für die Ukraine",
+          "oneLine": "Selenskyj fordert mehr Druck auf Russland, nachdem Trump gedroht hatte, die US-Unterstützung zu streichen.",
+          "sources": [
+            {
+              "source": "AP",
+              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXM5UFB0Mi00WFlGbFVJTEZkSjc3RzdsQzNoTEZvT05ldG9ONjhvdExobHNLQlNfdmNDSzBpblR4cHVPdDNic09xeE1RMXJnTjlrenJyR3ozQmxuQ1ZjRFBUUjU5MTFzUmdzNzgxQTdZUzNWV2t2RGhQSUlEUV9aMHQ3RGVpVkJVZ1hBZHR5Wjluc0RVZXVtbGltb0dvOEQwQ0J6RlNyTzg?oc=5",
+              "ausrichtung": "Mitte"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
